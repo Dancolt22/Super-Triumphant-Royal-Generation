@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Circular glowing backdrop -->
+  <circle cx="50" cy="50" r="42" fill="#d4af37" fill-opacity="0.1" stroke="#d4af37" stroke-opacity="0.2" stroke-width="2"/>
+  <!-- Gold cross brand icon -->
+  <path d="M45 15c0-1.1.9-2 2-2h6c1.1 0 2 .9 2 2v25h20c1.1 0 2 .9 2 2v6c0 1.1-.9 2-2 2H55v41c0 1.1-.9 2-2 2h-6c-1.1 0-2-.9-2-2V52H25c-1.1 0-2-.9-2-2v-6c0-1.1.9-2 2-2h20V15z" fill="#d4af37"/>
+</svg>
